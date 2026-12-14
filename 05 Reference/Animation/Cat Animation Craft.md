@@ -12,7 +12,7 @@ updated: 2026-11-13
 - **CatRun: still ~85-100% sine**, but the body uses **two** frequencies:
   - **Side-to-side at 1× per loop** (torso roll, head roll, tail swing, leg swing).
   - **Up-down at 2× per loop** (torso bob, torso pitch, head nod, tail lift, ear flop): one bounce per footfall.
-- So the craft is in **choosing mean, amplitude and phase per joint**, not in drawing key poses. This is easy to author in code, and it's the cheapest way for Claude to produce good-looking motion.
+- So the craft is in **choosing mean, amplitude and phase per joint**, not in drawing key poses. This is easy to author in code, and it's the cheapest way for the assistant to produce good-looking motion.
 
 ## The numbers that make it look alive
 ### 1. Offset everything (no two parts peak together)
@@ -50,7 +50,7 @@ Run: torso roll ±27° at 50%, head roll ±22° at 99%, so the **head is exactly
 - Last frame == first frame. Baked at 45 fps (idle) and 60 fps (run), Linear easing between frames (the smoothness comes from the dense sine samples, not from easing styles).
 - HumanoidRootPart is never animated; Tail15 (tip) is never animated.
 
-## Recipe for Claude: author a clip from waves
+## Recipe for the assistant: author a clip from waves
 1. **Pick the base pose** (mean values). Make it readable alone: a held silhouette with a clear line of action.
 2. **Pick the loop length**: idle 2-3 s, walk ~1 s, run 0.6-0.7 s.
 3. For each joint list `{channel, amp, phase, harmonic}`: body 1×, bounce 2× for gaits.

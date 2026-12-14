@@ -14,9 +14,9 @@ How to study a reference game or topic by splitting the work across cheap parall
 
    | Agent | Model | Scope | Output |
    |---|---|---|---|
-   | Loop + economy | Sonnet | loop, stats, rarities, prices, meta stats | `research/01 Loop and economy (raw).md` |
-   | UI | Haiku | HUD, menus, reveal animations, controls | `research/02 UI (raw).md` |
-   | Map + engagement | Sonnet | zones, layout, events, return triggers | `research/03 Map and engagement (raw).md` |
+   | Loop + economy | midrange model | loop, stats, rarities, prices, meta stats | `research/01 Loop and economy (raw).md` |
+   | UI | lightweight model | HUD, menus, reveal animations, controls | `research/02 UI (raw).md` |
+   | Map + engagement | midrange model | zones, layout, events, return triggers | `research/03 Map and engagement (raw).md` |
 
    Each prompt gives starting URLs, the exact scope, "tag every fact `[src: url]`, flag CONFLICT/UNVERIFIED, no invention", and the file path to write.
 3. **Synthesis (one strong model, main session):** one study note (how it works, UI, map, why it works, weak spots) plus one adaptation design note (mapping table, loop, numbers, priorities, open questions).

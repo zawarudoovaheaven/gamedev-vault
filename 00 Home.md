@@ -7,7 +7,7 @@ updated: 2026-12-13
 > [!info] Session start = read **only this note**. Open other notes only when a task needs them. All reference notes: [[Reference Index]].
 
 ## What this vault is
-A curated, public set of reusable game-development notes (mostly Roblox, Luau, Blender, VFX, animation, UI and Claude Code workflow). It was written while building games with Claude Code and is meant to be used as **long-term memory for an AI coding assistant** and as a plain reading library.
+A curated, public set of reusable game-development notes (mostly Roblox, Luau, Blender, VFX, animation, UI and a coding assistant workflow). It was written while building games with a coding assistant and is meant to be used as **long-term memory for an AI coding assistant** and as a plain reading library.
 
 Every note describes a technique, recipe or breakdown in its own words. Project status, designs, economy numbers and private asset ids were removed.
 
@@ -26,11 +26,11 @@ Workflow notes carry one of: **Tested** (really run and checked), **Used but unv
 | `05 Reference\Breakdowns\` | Studies of community kits: conventions, script patterns, combo timing |
 | `99 Templates\` | Note, Project and Session templates |
 
-## How to use this as Claude Code long-term memory
+## How to use this as a coding assistant long-term memory
 The pattern: **read only Home at session start, open notes on demand, log sessions.**
 
 1. Put this folder somewhere stable and open it as an Obsidian vault (optional, plain Markdown works too).
-2. Add one line to your project `CLAUDE.md` (see the README).
+2. Add one line to your project instructions (see the README).
 3. At session start the assistant reads only this note. Keep the "Now" list below short (3 to 5 lines).
 4. When a task needs a technique, it opens the matching note through [[Reference Index]] instead of reading everything.
 5. At the end of a session, log what was decided and what is next (template below), then update the "Now" list.
